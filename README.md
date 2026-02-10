@@ -64,7 +64,6 @@ Create a `.env` file in the root directory:
 
 ```
 PORT=3000
-PORT=3000
 OFFICIAL_EMAIL='your email id'
 GEMINI_API_KEY='your gemini key'
 ```
